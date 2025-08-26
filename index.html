@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outsourced Doers - Company Calendar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f5f5f5;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #0077b6;
+            margin-bottom: 5px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        
+        .calendar {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 2px;
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #ddd;
+            padding: 2px;
+        }
+        
+        .day-header {
+            background: #0077b6;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .day-cell {
+            background: white;
+            min-height: 200px;
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+        
+        .day-cell.weekend {
+            background: #f0f8ff;
+        }
+        
+        .day-cell.special {
+            background: #fff9e6;
+        }
+        
+        .date {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #0077b6;
+        }
+        
+        .event {
+            background: #e8f4f8;
+            padding: 5px;
+            margin: 3px 0;
+            border-radius: 3px;
+            font-size: 12px;
+            border-left: 3px solid #0077b6;
+        }
+        
+        .event.high-priority {
+            background: #ffe6e6;
+            border-left-color: #d00000;
+        }
+        
+        .event.medium-priority {
+            background: #fff5e6;
+            border-left-color: #f77f00;
+        }
+        
+        .event-time {
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .event-title {
+            margin: 2px 0;
+            color: #555;
+        }
+        
+        .attendees {
+            color: #888;
+            font-size: 10px;
+        }
+        
+        .special-note {
+            background: #ffd700;
+            color: #333;
+            padding: 5px;
+            margin: 5px 0;
+            border-radius: 3px;
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Outsourced Doers - Company Calendar</h1>
+    <div class="subtitle">Web Consulting, Stock Market & Currency Consulting</div>
+    
+    <div class="calendar">
+        <!-- Day Headers -->
+        <div class="day-header">Monday</div>
+        <div class="day-header">Tuesday</div>
+        <div class="day-header">Wednesday</div>
+        <div class="day-header">Thursday</div>
+        <div class="day-header">Friday</div>
+        <div class="day-header">Saturday</div>
+        <div class="day-header">Sunday</div>
+        
+        <!-- Week 1: Aug 25-31, 2025 -->
+        <div class="day-cell">
+            <div class="date">Aug 25</div>
+            <!-- Empty Monday -->
+        </div>
+        
+        <div class="day-cell">
+            <div class="date">Aug 26</div>
+            <div class="event high-priority">
+                <div class="event-time">8:00 AM</div>
+                <div class="event-title">Daily Stock & Currency Briefing</div>
+                <div class="attendees">All Team</div>
+            </div>
+            <div class="event">
+                <div class="event-time">10:30 AM</div>
+                <div class="event-title">Client Portfolio Review - TechCorp</div>
+                <div class="attendees">Sarah M., James K.</div>
+            </div>
+            <div class="event">
+                <div class="event-time">2:00 PM</div>
+                <div class="event-title">New Client Onboarding - Phoenix</div>
+                <div class="attendees">Maria L., Tom R.</div>
+            </div>
+            <div class="event">
+                <div class="event-time">4:30 PM</div>
+                <div class="event-title">Weekly Compliance Check</div>
+                <div class="attendees">Compliance Team</div>
+            </div>
+        </div>
+        
+        <div class="day-cell">
+            <div class="date">Aug 27</div>
+            <div class="event">
+                <div class="event-time">7:30 AM</div>
+                <div class="event-title">Pre-Market Currency Analysis</div>
+                <div class="attendees">Currency Team</div>
+            </div>
+            <div class="event high-priority">
+                <div class="event-time">9:00 AM</div>
+                <div class="event-title">Leadership Strategic Session</div>
+                <div class="attendees">C-Suite, VPs</div>
+            </div>
+            <div class="event high-priority">
+                <div class="event-time">10:00 AM</div>
+                <div class="event-title">Project Alpha - Web Consulting</div>
+                <div class="attendees">Tech Team, Client</div>
+            </div>
+            <div class="event medium-priority">
+                <div class="event-time">2:00 PM</div>
+                <div class="event-title">The Vex Group - Onboarding</div>
+                <div class="attendees">Full Service Team</div>
+            </div>
+            <div class="event">
+                <div class="event-time">4:00 PM</div>
+                <div class="event-title">Client Feedback Workshop</div>
+                <div class="attendees">Customer Success</div>
+            </div>
+        </div>
+        
+        <div class="day-cell">
+            <div class="date">Aug 28</div>
+            <div class="event high-priority">
+                <div class="event-time">9:00 AM</div>
+                <div class="event-title">Q3 Client Retention Strategy</div>
+                <div class="attendees">Senior Management</div>
+            </div>
+            <div class="event">
+                <div class="event-time">11:00 AM</div>
+                <div class="event-title">Tech Infrastructure Review</div>
+                <div class="attendees">IT Department</div>
+            </div>
+            <div class="event medium-priority">
+                <div class="event-time">1:30 PM</div>
+                <div class="event-title">Marketing Strategy Huddle</div>
+                <div class="attendees">Marketing Team</div>
+            </div>
+            <div class="event">
+                <div class="event-time">3:00 PM</div>
+                <div class="event-title">Competitive Analysis Workshop</div>
+                <div class="attendees">Research Team</div>
+            </div>
+            <div class="event">
+                <div class="event-time">5:00 PM</div>
+                <div class="event-title">Skills Development - Analytics</div>
+                <div class="attendees">Junior Analysts</div>
+            </div>
+        </div>
+        
+        <div class="day-cell">
+            <div class="date">Aug 29</div>
+            <div class="event high-priority">
+                <div class="event-time">8:30 AM</div>
+                <div class="event-title">Currency Market Review</div>
+                <div class="attendees">Currency Specialists</div>
+            </div>
+            <div class="event">
+                <div class="event-time">10:00 AM</div>
+                <div class="event-title">Stock Market Trend Analysis</div>
+                <div class="attendees">Equity Team</div>
+            </div>
+            <div class="event high-priority">
+                <div class="event-time">11:00 AM</div>
+                <div class="event-title">Q4 Financial Projections</div>
+                <div class="attendees">Executive Team</div>
+            </div>
+            <div class="event medium-priority">
+                <div class="event-time">2:00 PM</div>
+                <div class="event-title">Resource Allocation Review</div>
+                <div class="attendees">Department Heads</div>
+            </div>
+            <div class="event">
+                <div class="event-time">3:30 PM</div>
+                <div class="event-title">End-of-Week Client Check-ins</div>
+                <div class="attendees">Account Managers</div>
+            </div>
+        </div>
+        
+        <div class="day-cell weekend special">
+            <div class="date">Aug 30</div>
+            <div class="special-note">💰 SALARY DAY</div>
+            <div class="event medium-priority">
+                <div class="event-time">10:00 AM</div>
+                <div class="event-title">Weekly Market Summary</div>
+                <div class="attendees">Senior Analysts</div>
+            </div>
+            <div class="event">
+                <div class="event-time">12:00 PM</div>
+                <div class="event-title">Payroll Processing</div>
+                <div class="attendees">HR, Finance</div>
+            </div>
+            <div class="event">
+                <div class="event-time">3:00 PM</div>
+                <div class="event-title">Virtual Escape Room</div>
+                <div class="attendees">All Staff (Optional)</div>
+            </div>
+        </div>
+        
+        <div class="day-cell weekend">
+            <div class="date">Aug 31</div>
+            <div class="event">
+                <div class="event-time">Morning</div>
+                <div class="event-title">Monthly Prep Work</div>
+                <div class="attendees">Department Leads</div>
+            </div>
+        </div>
+        
+        <!-- Week 2: Sept 1-7, 2025 -->
+        <div class="day-cell special">
+            <div class="date">Sep 1</div>
+            <div class="special-note">🚀 MONTHLY KICKOFF</div>
+            <div class="event high-priority">
+                <div class="event-time">9:00 AM</div>
+                <div class="event-title">Monthly Kickoff Meeting</div>
+                <div class="attendees">All Staff</div>
+            </div>
+            <div class="event high-priority">
+                <div class="event-time">11:00 AM</div>
+                <div class="event-title">New Hire Orientation</div>
+                <div class="event-title">Maria S. & Jasper F. Vegas</div>
+                <div class="attendees">HR, Managers</div>
+            </div>
+            <div class="event medium-priority">
+                <div class="event-time">2:00 PM</div>
+                <div class="event-title">Cryptocurrency Trends Research</div>
+                <div class="attendees">Market Research</div>
+            </div>
+        </div>
+        
+        <div class="day-cell">
+            <div class="date">Sep 2</div>
+            <div class="event">
+                <div class="event-time">8:00 AM</div>
+                <div class="event-title">Daily Market Briefing</div>
+                <div class="attendees">All Team</div>
+            </div>
+            <div class="event medium-priority">
+                <div class="event-time">10:30 AM</div>
+                <div class="event-title">Project Sigma Follow-up</div>
+                <div class="attendees">Project Team</div>
+            </div>
+            <div class="event">
+                <div class="event-time">1:00 PM</div>
+                <div class="event-title">Advanced Web Analytics Workshop</div>
+                <div class="attendees">Dev Team</div>
+            </div>
+            <div class="event">
+                <div class="event-time">3:30 PM</div>
+                <div class="event-title">Client Relations Training</div>
+                <div class="attendees">New Hires</div>
+            </div>
+        </div>
+        
+        <div class="day-cell">
+            <div class="date">Sep 3</div>
+            <div class="event high-priority">
+                <div class="event-time">8:00 AM</div>
+                <div class="event-title">Stock Market Forecast</div>
+                <div class="attendees">Investment Team</div>
+            </div>
+            <div class="event">
+                <div class="event-time">10:00 AM</div>
+                <div class="event-title">Weekly Team Standup</div>
+                <div class="attendees">All Departments</div>
+            </div>
+            <div class="event medium-priority">
+                <div class="event-time">1:00 PM</div>
+                <div class="event-title">Client Relations Call</div>
+                <div class="event-title">All Active Clients</div>
+                <div class="attendees">Account Managers</div>
+            </div>
+            <div class="event">
+                <div class="event-time">3:00 PM</div>
+                <div class="event-title">Product Development Review</div>
+                <div class="attendees">Product Team</div>
+            </div>
+        </div>
+        
+        <div class="day-cell">
+            <div class="date">Sep 4</div>
+            <div class="event">
+                <div class="event-time">8:30 AM</div>
+                <div class="event-title">Morning Market Update</div>
+                <div class="attendees">Trading Team</div>
+            </div>
+            <div class="event high-priority">
+                <div class="event-time">9:30 AM</div>
+                <div class="event-title">Currency Risk Analysis</div>
+                <div class="attendees">Risk Management</div>
+            </div>
+            <div class="event">
+                <div class="event-time">1:00 PM</div>
+                <div class="event-title">Lunch & Learn: Market Trends</div>
+                <div class="attendees">All Interested</div>
+            </div>
+            <div class="event medium-priority">
+                <div class="event-time">2:30 PM</div>
+                <div class="event-title">Security & Compliance Review</div>
+                <div class="attendees">IT, Legal</div>
+            </div>
+            <div class="event">
+                <div class="event-time">4:00 PM</div>
+                <div class="event-title">Performance Metrics Analysis</div>
+                <div class="attendees">Analytics Team</div>
+            </div>
+        </div>
+        
+        <div class="day-cell special">
+            <div class="date">Sep 5</div>
+            <div class="special-note">💰 LOAN RELEASE - Jasper F. Vegas</div>
+            <div class="event">
+                <div class="event-time">9:00 AM</div>
+                <div class="event-title">Loan Processing - Jasper F.</div>
+                <div class="attendees">HR, Finance</div>
+            </div>
+            <div class="event medium-priority">
+                <div class="event-time">10:00 AM</div>
+                <div class="event-title">Weekly Review Meeting</div>
+                <div class="attendees">Management Team</div>
+            </div>
+            <div class="event">
+                <div class="event-time">2:00 PM</div>
+                <div class="event-title">Client Success Stories Review</div>
+                <div class="attendees">Marketing, Sales</div>
+            </div>
+            <div class="event">
+                <div class="event-time">4:00 PM</div>
+                <div class="event-title">End of Week Social Mixer</div>
+                <div class="attendees">All Staff</div>
+            </div>
+        </div>
+        
+        <div class="day-cell weekend">
+            <div class="date">Sep 6</div>
+            <div class="event">
+                <div class="event-time">Morning</div>
+                <div class="event-title">Weekend Market Watch</div>
+                <div class="attendees">On-call Team</div>
+            </div>
+        </div>
+        
+        <div class="day-cell weekend">
+            <div class="date">Sep 7</div>
+            <div class="event">
+                <div class="event-time">Evening</div>
+                <div class="event-title">Week Prep & Planning</div>
+                <div class="attendees">Senior Staff</div>
+            </div>
+        </div>
+    </div>
+</body>
+                  </html>
